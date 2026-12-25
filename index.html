@@ -4,32 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>船原 滉樹 | Koju Funahara</title>
-<meta name="description" content="船原滉樹（Koju）のプロフィールサイト。東京電機大学 情報システム工学科。こころぼっと運営。">
+<meta name="description" content="船原滉樹（Koju）のプロフィールサイト。東京電機大学 情報システム工学科。機械学習の研究と、こころぼっと・各種アプリの開発・運営を行っています。">
+<link rel="canonical" href="https://it-engineer-k.github.io/">
 <meta property="og:title" content="船原 滉樹 | Koju Funahara">
 <meta property="og:description" content="AIと、心と、宇宙のこと。船原滉樹のプロフィールサイト。">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://it-engineer-k.github.io/">
 <meta property="og:image" content="https://it-engineer-k.github.io/images/koju.jpg">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9861757930034185"
      crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="icon" href="images/koju.jpg" type="image/x-icon">
+<link rel="icon" href="images/koju.jpg" type="image/jpeg">
 <style>
 :root{
-  --bg:#fbf7f2; --surface:#ffffff; --text:#3d3a4b; --muted:#7a7589;
+  --bg:#fbf7f2; --surface:#ffffff; --text:#3d3a4b; --muted:#706b7f;
   --peach:#f4a98f; --mint:#9dd6c4; --lav:#bcaee6; --sun:#f7d58b;
   --line:#ece5dc; --shadow:0 8px 28px rgba(90,70,60,.08);
   --chip:#f6efe7; --mono:#000;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#1f1d26; --surface:#2a2733; --text:#ece8f2; --muted:#a7a1b5;
+    --bg:#1f1d26; --surface:#2a2733; --text:#ece8f2; --muted:#b0aac0;
     --line:#3a3645; --shadow:0 8px 28px rgba(0,0,0,.3); --chip:#34303f; --hl:#8a5a78; --mono:#fff;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#1f1d26; --surface:#2a2733; --text:#ece8f2; --muted:#a7a1b5;
+  --bg:#1f1d26; --surface:#2a2733; --text:#ece8f2; --muted:#b0aac0;
   --line:#3a3645; --shadow:0 8px 28px rgba(0,0,0,.3); --chip:#34303f; --hl:#8a5a78; --mono:#fff;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -41,76 +43,89 @@ body{
   line-height:1.85; letter-spacing:.02em;
 }
 a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--peach);outline-offset:3px;border-radius:8px}
 .wrap{max-width:880px;margin:0 auto;padding:0 20px}
 
 /* nav */
 nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);
-  background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
-nav .logo{font-weight:900;text-decoration:none;font-size:1.1rem}
+  background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding-top:4px;padding-bottom:4px}
+nav .logo{font-weight:900;text-decoration:none;font-size:1.1rem;flex:none;padding:8px 0}
 nav .logo span{color:var(--peach)}
-nav ul{display:flex;gap:18px;list-style:none;font-size:.9rem}
-nav ul a{text-decoration:none;color:var(--muted)}
-nav ul a:hover{color:var(--text)}
+nav .nav-right{display:flex;align-items:center;gap:8px;min-width:0}
+nav ul{display:flex;gap:4px;list-style:none;font-size:.88rem;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav ul::-webkit-scrollbar{display:none}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;color:var(--muted);white-space:nowrap;border-radius:8px}
+nav ul a:hover{color:var(--text);background:color-mix(in srgb,var(--chip) 65%,transparent)}
 #theme{border:none;background:var(--chip);color:var(--text);border-radius:999px;
-  width:34px;height:34px;cursor:pointer;font-size:1rem;line-height:1;margin-left:12px;display:grid;place-items:center}
-@media(max-width:640px){nav ul{display:none}}
+  width:44px;height:44px;flex:none;cursor:pointer;display:grid;place-items:center}
+#theme:hover{background:var(--line)}
 
 /* hero */
-.hero{position:relative;padding:96px 0 80px;text-align:center}
-.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.45;z-index:-1;
+.hero{position:relative;padding:80px 0 64px;text-align:center}
+.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.45;z-index:-1;pointer-events:none;
   animation:float 12s ease-in-out infinite}
 .b1{width:280px;height:280px;background:var(--peach);top:20px;left:-60px}
 .b2{width:240px;height:240px;background:var(--mint);top:120px;right:-40px;animation-delay:-4s}
 .b3{width:200px;height:200px;background:var(--lav);bottom:-20px;left:40%;animation-delay:-8s}
 @keyframes float{50%{transform:translate(20px,-24px) scale(1.06)}}
-.avatar{display:block;width:140px;height:140px;border-radius:50%;margin:0 auto 24px;object-fit:cover;
+.avatar{display:block;width:140px;height:140px;border-radius:50%;margin:0 auto 22px;object-fit:cover;
   border:5px solid var(--surface);outline:3px solid color-mix(in srgb,var(--peach) 60%,transparent);box-shadow:var(--shadow)}
 .hero h1{font-size:clamp(2rem,6vw,3rem);font-weight:900;line-height:1.3}
 .hero .en{color:var(--muted);font-size:1rem;margin-top:4px}
-.hero .tag{margin-top:22px;font-size:1.05rem}
+.hero .tag{margin-top:20px;font-size:1.05rem}
 .hero .tag b{background:linear-gradient(transparent 60%,color-mix(in srgb,var(--hl,var(--sun)) 70%,transparent) 60%)}
-.links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;
   background:var(--surface);border:1px solid var(--line);text-decoration:none;font-size:.9rem;
   box-shadow:var(--shadow);transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}
 .ico{height:16px;width:auto}
 .sico{width:16px;height:16px;flex:none}
 .sico.mono{fill:var(--mono)}
+.vico{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cico{width:14px;height:14px;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .with-ico{display:flex;align-items:center;gap:10px}
 .with-ico a{text-decoration:none}
 .card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-decoration-color:var(--peach);text-underline-offset:4px}
+.card h3 a::after{content:" ↗";color:var(--peach);font-size:.9em}
 .card p a{color:var(--text)}
-.timeline p a{color:var(--text);text-decoration:underline;text-decoration-color:var(--peach)}
+.card-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.card-link{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:4px 12px;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg);font-size:.82rem;text-decoration:none;color:var(--text)}
+.card-link:hover{border-color:var(--peach)}
+.card-link::after{content:" ↗";color:var(--peach);font-size:.85em}
+.timeline p a{color:var(--text);text-decoration:underline;text-decoration-color:var(--peach);text-underline-offset:3px}
 .plist{list-style:none;display:grid;gap:12px}
 .plist li{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:10px}
 .plist li:last-child{border-bottom:none;padding-bottom:0}
 .plist a{font-weight:700;text-decoration:none}
+.plist a:hover{text-decoration:underline;text-decoration-color:var(--peach);text-underline-offset:3px}
 .plist a::after{content:" ↗";color:var(--peach)}
 .plist span{color:var(--muted);font-size:.9rem}
 .ico-lg{height:30px;width:auto}
 
 /* sections */
-section{padding:56px 0}
-h2{font-size:1.5rem;font-weight:900;margin-bottom:24px;display:flex;align-items:center;gap:10px}
+section{padding:48px 0;scroll-margin-top:68px}
+h2{font-size:1.5rem;font-weight:900;margin-bottom:22px;display:flex;align-items:center;gap:10px}
 h2::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--dot,var(--peach))}
-.card{background:var(--surface);border-radius:24px;padding:26px;box-shadow:var(--shadow);border:1px solid var(--line)}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--surface);border-radius:24px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
 .card h3{font-size:1.1rem;margin-bottom:6px}
 .card p{color:var(--muted);font-size:.95rem}
 .meta{font-size:.8rem;color:var(--muted);margin-bottom:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.chip{background:var(--chip);border-radius:999px;padding:3px 12px;font-size:.8rem}
-.badge{display:inline-block;background:var(--sun);color:#5a4520;border-radius:8px;padding:1px 10px;font-size:.78rem;font-weight:700;margin-top:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--chip);border-radius:999px;padding:4px 12px;font-size:.8rem}
+.badge{display:inline-flex;align-items:center;gap:6px;background:var(--sun);color:#4f3c18;border-radius:10px;padding:4px 11px;font-size:.77rem;font-weight:700;line-height:1.45;margin-top:10px;text-decoration:none}
 
 dl.profile{display:grid;grid-template-columns:auto 1fr;gap:10px 20px}
 dl.profile dt{color:var(--muted);font-size:.9rem;white-space:nowrap}
 @media(max-width:480px){dl.profile{grid-template-columns:1fr;gap:2px}dl.profile dd{margin-bottom:10px}}
 
-.vision{display:grid;gap:14px}
+.vision{display:grid;gap:16px}
 .vision li{list-style:none;display:flex;gap:14px;align-items:flex-start}
-.vision .ic{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem}
+.vision .ic{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:var(--text)}
 
 .timeline{border-left:3px dashed var(--line);padding-left:22px;display:grid;gap:22px}
 .timeline li{list-style:none;position:relative}
@@ -118,23 +133,46 @@ dl.profile dt{color:var(--muted);font-size:.9rem;white-space:nowrap}
   background:var(--mint);border:3px solid var(--bg)}
 .timeline .when{font-size:.8rem;color:var(--muted)}
 
-footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem}
+footer{text-align:center;padding:40px 0 56px;color:var(--muted);font-size:.86rem}
+footer .foot-nav{margin-top:10px}
+footer a{text-underline-offset:3px}
 
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
 .reveal.show{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.blob{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"船原 滉樹","alternateName":["Koju Funahara","こんじゅー"],"url":"https://it-engineer-k.github.io/","image":"https://it-engineer-k.github.io/images/koju.jpg","affiliation":{"@type":"CollegeOrUniversity","name":"東京電機大学"},"sameAs":["https://github.com/IT-Engineer-K","https://x.com/IT16710274","https://x.com/Alef2l","https://www.youtube.com/@konju","https://www.instagram.com/it_engineer_k/","https://cocorobot.me"]}
+{"@context":"https://schema.org","@type":"Person","name":"船原 滉樹","alternateName":["Koju Funahara","こんじゅー"],"url":"https://it-engineer-k.github.io/","image":"https://it-engineer-k.github.io/images/koju.jpg","affiliation":{"@type":"CollegeOrUniversity","name":"東京電機大学"},"sameAs":["https://github.com/IT-Engineer-K","https://x.com/IT16710274","https://x.com/Alef2l","https://www.youtube.com/@konju","https://www.instagram.com/it_engineer_k/","https://cocorobot.me","https://poikatsulog.web.app","https://toei-pass-navi.web.app"]}
 </script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-gh" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="i-yt" viewBox="0 0 24 24"><path fill="#fff" d="M9 7.8v8.4l7.5-4.2z"/><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path fill="#fff" d="M9 7.8v8.4l7.5-4.2z"/><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 12.5 7 21l5-2.5L17 21l-1.5-8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 5a3 3 0 0 0-3 3v.2A2.8 2.8 0 0 0 4 11a2.8 2.8 0 0 0 1.4 2.4A3 3 0 0 0 8 18h1V5zm6 0a3 3 0 0 1 3 3v.2A2.8 2.8 0 0 1 20 11a2.8 2.8 0 0 1-1.4 2.4A3 3 0 0 1 16 18h-1V5zM9 10h2m2 0h2"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M8 4h8"/><circle cx="9.5" cy="13.5" r="1"/><circle cx="14.5" cy="13.5" r="1"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 3c4 2 6 6 6 11l-3 3H9l-3-3c0-5 2-9 6-11z"/><path d="M9 17l-2 3m8-3 2 3M12 17v4"/><circle cx="12" cy="10" r="1.5"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-10-2 12"/></symbol>
+  <symbol id="i-wand" viewBox="0 0 24 24"><path d="M4 20 18 6M15 4v3M20 9h-3M10 6l1 2M6 10l2 1"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="10" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 19 5c0 8-5 14-14 14z"/><path d="M5 19c4-4 8-7 14-14"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.2 2.2m9.8 9.8 2.2 2.2M19.1 4.9l-2.2 2.2m-9.8 9.8-2.2 2.2"/></symbol>
+  <symbol id="i-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-30 12 12)"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19h16M7 15l4-4 3 3 5-6"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M6 7h12M6 7l-3 6h6zm12 0-3 6h6zM8 20h8"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.9 7.6-4.4M8.2 13.1l7.6 4.4"/></symbol>
+</svg>
 
-<nav>
+<nav aria-label="サイト内ナビゲーション">
   <div class="wrap">
     <a class="logo" href="#top">Koju<span>.</span></a>
-    <div style="display:flex;align-items:center">
+    <div class="nav-right">
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#history">History</a></li>
@@ -144,13 +182,13 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
         <li><a href="#playground">Playground</a></li>
         <li><a href="#likes">Likes</a></li>
       </ul>
-      <button id="theme" aria-label="テーマ切替">◐</button>
+      <button id="theme" type="button" aria-label="テーマ切替"><svg class="sico" aria-hidden="true"><use href="#i-theme"/></svg></button>
     </div>
   </div>
 </nav>
 
 <header class="hero wrap" id="top">
-  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
   <img class="avatar" src="images/koju.jpg" alt="船原滉樹の写真" width="140" height="140">
   <h1>船原 滉樹</h1>
   <p class="en">Koju Funahara ／ こうじゅ</p>
@@ -163,7 +201,7 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
     <a class="btn" href="https://github.com/IT-Engineer-K" target="_blank" rel="noopener"><svg class="sico mono" aria-hidden="true"><use href="#i-gh"/></svg> GitHub</a>
     <a class="btn" href="https://x.com/IT16710274" target="_blank" rel="noopener"><svg class="sico mono" aria-hidden="true"><use href="#i-x"/></svg> こんじゅー</a>
     <a class="btn" href="https://x.com/Alef2l" target="_blank" rel="noopener"><svg class="sico mono" aria-hidden="true"><use href="#i-x"/></svg> フロンティアAI研究所</a>
-    <a class="btn" href="https://www.youtube.com/@konju" target="_blank" rel="noopener"><svg class="sico " aria-hidden="true"><use href="#i-yt"/></svg> YouTube</a>
+    <a class="btn" href="https://www.youtube.com/@konju" target="_blank" rel="noopener"><svg class="sico" aria-hidden="true"><use href="#i-yt"/></svg> YouTube</a>
     <a class="btn" href="https://www.instagram.com/it_engineer_k/" target="_blank" rel="noopener"><svg class="sico mono" aria-hidden="true"><use href="#i-ig"/></svg> Instagram</a>
   </div>
 </header>
@@ -179,7 +217,7 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
         <dt>所属</dt><dd>東京電機大学 システムデザイン工学部 情報システム工学科 4年（2023年4月入学）</dd>
         <dt>研究室</dt><dd>無線通信セキュリティ研究室（朱研究室）</dd>
         <dt>進路</dt><dd>大学院進学を志望（機械学習分野）</dd>
-        <dt>活動</dt><dd>メンタルウェルネスAI「こころぼっと」の開発・運営</dd>
+        <dt>活動</dt><dd>メンタルウェルネスAI「こころぼっと」および Android / Web アプリの開発・運営</dd>
         <dt>性格タイプ</dt><dd>INFP-T</dd>
         <dt>特性</dt><dd>チック症・ADHD（精神障害者手帳あり）</dd>
         <dt>英語</dt><dd>TOEIC L&amp;R IP（オンライン）615点（Listening 400／Reading 215、2025年11月）</dd>
@@ -201,24 +239,24 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
           <p>Scratchでゲームをつくり始め、UnityとAndroidアプリ開発を独学。趣味で機械学習モデルも自作。</p></li>
         <li><div class="when">2021年</div>
           <h3>GitHubで作品の公開を始める</h3>
-          <p>Unityのゲーム、<a href="https://it-engineer-k.github.io/YouTube-API-Code/">YouTube Data APIのコード</a>、<a href="https://it-engineer-k.github.io/Markov-chain/">マルコフ連鎖の文章生成</a>、<a href="https://it-engineer-k.github.io/img-rotation/">画像回転ツール</a>などを公開。</p></li>
+          <p>Unityのゲーム、<a href="https://it-engineer-k.github.io/YouTube-API-Code/" target="_blank" rel="noopener">YouTube Data APIのコード</a>、<a href="https://it-engineer-k.github.io/Markov-chain/" target="_blank" rel="noopener">マルコフ連鎖の文章生成</a>、<a href="https://it-engineer-k.github.io/img-rotation/" target="_blank" rel="noopener">画像回転ツール</a>などを公開。</p></li>
         <li><div class="when">2022年</div>
           <h3>Androidアプリ「ロック画メモ」をリリース</h3>
-          <p>3月に<a href="https://it-engineer-k.github.io/myAd/MU/ad.html">ロック画メモ</a>を公開。4月にUnityゲーム<a href="https://it-engineer-k.github.io/MyApp/Space_Shooter_2D/">Space Shooter 2D</a>・Flight In Shinjuku、<a href="https://it-engineer-k.github.io/Beat/">うなり実験</a>を公開。</p></li>
+          <p>3月に<a href="https://play.google.com/store/apps/details?id=com.konju.memoapp" target="_blank" rel="noopener">ロック画メモ</a>を公開。4月にUnityゲーム<a href="https://it-engineer-k.github.io/MyApp/Space_Shooter_2D/" target="_blank" rel="noopener">Space Shooter 2D</a>・Flight In Shinjuku、<a href="https://it-engineer-k.github.io/Beat/" target="_blank" rel="noopener">うなり実験</a>を公開。</p></li>
         <li><div class="when">2023年</div>
           <h3>東京電機大学に入学</h3>
-          <p>2月に<a href="https://it-engineer-k.github.io/mood-moriage-gakudan/">ムード盛り上げシステム</a>を公開。4月、東京電機大学 システムデザイン工学部 情報システム工学科に入学。</p></li>
+          <p>2月に<a href="https://it-engineer-k.github.io/mood-moriage-gakudan/" target="_blank" rel="noopener">ムード盛り上げシステム</a>を公開。4月、東京電機大学 システムデザイン工学部 情報システム工学科に入学。</p></li>
         <li><div class="when">2024年</div>
           <h3>こころぼっと公開、オセロAIを開発</h3>
-          <p>7月19日にメンタルウェルネスAI<a href="https://cocorobot.me">こころぼっと</a>を公開。<a href="https://github.com/IT-Engineer-K/OthelloArena">オセロAI</a>を開発。</p></li>
+          <p>7月19日にメンタルウェルネスAI<a href="https://cocorobot.me" target="_blank" rel="noopener">こころぼっと</a>を公開。<a href="https://github.com/IT-Engineer-K/OthelloArena" target="_blank" rel="noopener">オセロAI</a>を開発。</p></li>
         <li><div class="when">2025年</div>
           <h3>ゆるたす開発、TOEIC IP 615点</h3>
-          <p>6月に進捗管理アプリ<a href="https://it-engineer-k.github.io/yutrutasu/">ゆるたす</a>の開発を開始。ドローン講習会でTA。11月にTOEIC L&amp;R IP（オンライン）615点。</p></li>
+          <p>6月に進捗管理アプリ<a href="https://it-engineer-k.github.io/yutrutasu/" target="_blank" rel="noopener">ゆるたす</a>の開発を開始。ドローン講習会でTA。11月にTOEIC L&amp;R IP（オンライン）615点。</p></li>
         <li><div class="when">2026年</div>
-          <h3>ひとやすみタロット公開</h3>
-          <p>3〜4月に<a href="https://github.com/IT-Engineer-K/AI-life-adviser">AI-life-adviser</a>・<a href="https://github.com/IT-Engineer-K/MCP-practive">MCPサーバの自作</a>・<a href="https://github.com/IT-Engineer-K/Code-Dirt-Checker">Code-Dirt-Checker</a>を公開。こころぼっとの累計のやり取りが約5万回に（8月時点）。9月に<a href="https://it-engineer-k.github.io/TalotWeb/">ひとやすみタロット</a>を公開。</p></li>
+          <h3>複数の個人アプリ・Web版・OSSライブラリを公開</h3>
+          <p>3〜4月に<a href="https://github.com/IT-Engineer-K/AI-life-adviser" target="_blank" rel="noopener">AI-life-adviser</a>・<a href="https://github.com/IT-Engineer-K/MCP-practive" target="_blank" rel="noopener">MCPサーバの自作</a>・<a href="https://github.com/IT-Engineer-K/Code-Dirt-Checker" target="_blank" rel="noopener">Code-Dirt-Checker</a>を公開。8月時点でこころぼっとの累計のやり取りが約5万回に。9〜12月に<a href="https://it-engineer-k.github.io/TalotWeb/" target="_blank" rel="noopener">今日のタロット</a>、<a href="https://poikatsulog.web.app/" target="_blank" rel="noopener">ポイ活記録</a>、<a href="https://toei-pass-navi.web.app/" target="_blank" rel="noopener">都営パスナビ</a>、および Python OSS 群・MCP サーバを公開。</p></li>
       </ul>
-      <p style="margin-top:18px;font-size:.8rem">※ 2021年以降の時期は、主に GitHub リポジトリの作成時期にもとづく。</p>
+      <p style="margin-top:18px;font-size:.8rem;color:var(--muted)">※ 2021年以降の時期は、主に GitHub リポジトリの作成時期・アプリ公開時期にもとづく。</p>
     </div>
   </section>
 
@@ -226,11 +264,11 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
     <h2>Vision</h2>
     <div class="card">
       <ul class="vision">
-        <li><span class="ic" style="background:color-mix(in srgb,var(--lav) 35%,transparent)">🧠</span>
+        <li><span class="ic" style="background:color-mix(in srgb,var(--lav) 35%,transparent)"><svg class="vico" aria-hidden="true"><use href="#i-brain"/></svg></span>
           <div><h3>AI基盤モデルをつくるスタートアップ</h3><p>自前の基盤モデルを開発する会社を立ち上げたい。</p></div></li>
-        <li><span class="ic" style="background:color-mix(in srgb,var(--mint) 35%,transparent)">🤖</span>
+        <li><span class="ic" style="background:color-mix(in srgb,var(--mint) 35%,transparent)"><svg class="vico" aria-hidden="true"><use href="#i-bot"/></svg></span>
           <div><h3>AIが経営するロボット開発会社</h3><p>ロボット開発事業を、AIが完全に経営する会社をつくりたい。</p></div></li>
-        <li><span class="ic" style="background:color-mix(in srgb,var(--peach) 35%,transparent)">🚀</span>
+        <li><span class="ic" style="background:color-mix(in srgb,var(--peach) 35%,transparent)"><svg class="vico" aria-hidden="true"><use href="#i-rocket"/></svg></span>
           <div><h3>フォン・ノイマン探査機</h3><p>すべての地球人が、宇宙の彼方の情報にアクセスできるようにしたい。</p></div></li>
       </ul>
     </div>
@@ -243,41 +281,95 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
         <div class="meta">Web サービス ／ 運営中</div>
         <h3 class="with-ico"><img src="images/cocorobot.svg" alt="こころぼっとのアイコン" class="ico-lg"><a href="https://cocorobot.me" target="_blank" rel="noopener">こころぼっと</a></h3>
         <p>LLMベースのメンタルウェルネスAIチャット。アカウントなしで気軽に話せる設計。累計約5万回のやり取り（2026年8月時点）。</p>
-        <a class="badge" href="https://cocorobot.me/blog/idea-contest" target="_blank" rel="noopener" style="text-decoration:none">🏆 第22回 TDUアイディアコンテスト 優秀賞（2025年1月）</a>
+        <a class="badge" href="https://cocorobot.me/blog/idea-contest" target="_blank" rel="noopener"><svg class="cico" aria-hidden="true"><use href="#i-award"/></svg>第22回 TDUアイディアコンテスト 優秀賞（2025年1月）</a>
         <div class="chips"><span class="chip">Django</span><span class="chip">Azure</span><span class="chip">LLM</span></div>
       </div>
+
       <div class="card">
-        <div class="meta">Web ／ Android アプリ</div>
-        <h3 class="with-ico"><img src="https://it-engineer-k.github.io/TalotWeb/images/icon.svg" alt="" class="ico-lg" width="30" height="30"><a href="https://it-engineer-k.github.io/TalotWeb/" target="_blank" rel="noopener">ひとやすみタロット</a></h3>
-        <p>質問に答えてカードを引くだけ。占い師と話しているような流れで、やさしい言葉で占うタロットアプリ。会員登録なし。カード78枚の解説や、占いの読み物も公開中。</p>
-        <div class="chips"><span class="chip">Android</span><span class="chip">Python（静的サイト生成）</span></div>
+        <div class="meta">Android アプリ</div>
+        <h3><a href="https://play.google.com/store/apps/details?id=com.konju.poikatsulog" target="_blank" rel="noopener">ポイ活記録</a></h3>
+        <p>アプリごとにポイントを3タップで記録できるポイ活管理アプリ。ログイン不要・端末内保存で、日別カレンダーや月別推移グラフに対応。</p>
+        <div class="card-links">
+          <a class="card-link" href="https://play.google.com/store/apps/details?id=com.konju.poikatsulog" target="_blank" rel="noopener">Google Play</a>
+          <a class="card-link" href="https://poikatsulog.web.app/" target="_blank" rel="noopener">紹介ページ</a>
+        </div>
+        <div class="chips"><span class="chip">Kotlin</span><span class="chip">Compose</span><span class="chip">AdMob</span></div>
       </div>
+
       <div class="card">
-        <div class="meta">アプリ</div>
-        <h3><a href="https://it-engineer-k.github.io/yutrutasu/" target="_blank" rel="noopener">ゆるたす</a></h3>
+        <div class="meta">Android アプリ ／ Web</div>
+        <h3><a href="https://toei-pass-navi.web.app/" target="_blank" rel="noopener">都営パスナビ</a></h3>
+        <p>都営無料乗車券や定期券を考慮し、乗り越し分の最安ルートを比較できるオフライン乗換検索。圏外の地下でもそのまま調べられます。</p>
+        <div class="card-links">
+          <a class="card-link" href="https://toei-pass-navi.web.app/" target="_blank" rel="noopener">Web版</a>
+          <a class="card-link" href="https://play.google.com/store/apps/details?id=com.konju.toeipassnavi" target="_blank" rel="noopener">Google Play</a>
+        </div>
+        <div class="chips"><span class="chip">Kotlin</span><span class="chip">5言語</span><span class="chip">オフライン</span></div>
+      </div>
+
+      <div class="card">
+        <div class="meta">Android アプリ ／ 紹介サイト</div>
+        <h3 class="with-ico"><img src="https://it-engineer-k.github.io/TalotWeb/images/icon.svg" alt="" class="ico-lg" width="30" height="30"><a href="https://it-engineer-k.github.io/TalotWeb/" target="_blank" rel="noopener">今日のタロット</a></h3>
+        <p>質問に答えてカードを引くだけ。占い師と話しているような流れで、やさしい言葉で占うタロットアプリ。会員登録なし。カード78枚の解説や、占いの読み物も公開中。</p>
+        <div class="card-links">
+          <a class="card-link" href="https://play.google.com/store/apps/details?id=com.konju.talot" target="_blank" rel="noopener">Google Play</a>
+          <a class="card-link" href="https://it-engineer-k.github.io/TalotWeb/" target="_blank" rel="noopener">紹介サイト</a>
+        </div>
+        <div class="chips"><span class="chip">Kotlin</span><span class="chip">Python（静的サイト生成）</span></div>
+      </div>
+
+      <div class="card">
+        <div class="meta">Android アプリ</div>
+        <h3><a href="https://play.google.com/store/apps/details?id=com.konju.memoapp" target="_blank" rel="noopener">ロック画メモ</a></h3>
+        <p>スマホのロック画面やホーム画面の壁紙にメモを表示するアプリ。持ち物メモや英単語帳に。</p>
+        <div class="card-links">
+          <a class="card-link" href="https://play.google.com/store/apps/details?id=com.konju.memoapp" target="_blank" rel="noopener">Google Play</a>
+          <a class="card-link" href="https://lock-ga-memo.web.app/" target="_blank" rel="noopener">紹介ページ</a>
+          <a class="card-link" href="https://it-engineer-k.github.io/Lock-GA-Memo/privacy%20policy/" target="_blank" rel="noopener">プライバシーポリシー</a>
+        </div>
+        <div class="chips"><span class="chip">Android</span><span class="chip">AdMob</span></div>
+      </div>
+
+      <div class="card">
+        <div class="meta">Android アプリ</div>
+        <h3><a href="https://play.google.com/store/apps/details?id=com.konju.yurutasu" target="_blank" rel="noopener">ゆるたす</a></h3>
         <p>やる気が出ない日でも「ちょっとやった」が記録できる、疲れやすい人のためのやさしい進捗管理アプリ。進捗は 0%／50%／100% の3段階。</p>
-        <p style="margin-top:6px;font-size:.85rem"><a href="https://it-engineer-k.github.io/yurutasu-privacy-policy/" target="_blank" rel="noopener">プライバシーポリシー</a></p>
+        <div class="card-links">
+          <a class="card-link" href="https://play.google.com/store/apps/details?id=com.konju.yurutasu" target="_blank" rel="noopener">Google Play</a>
+          <a class="card-link" href="https://it-engineer-k.github.io/yutrutasu/" target="_blank" rel="noopener">開発ドキュメント</a>
+          <a class="card-link" href="https://it-engineer-k.github.io/yurutasu-privacy-policy/" target="_blank" rel="noopener">プライバシーポリシー</a>
+        </div>
         <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span></div>
       </div>
+
+      <div class="card">
+        <div class="meta">Android アプリ</div>
+        <h3><a href="https://play.google.com/store/apps/details?id=com.konju.positivesleep" target="_blank" rel="noopener">Positive Sleep</a></h3>
+        <p>登録した呼び方で前向きな言葉をゆっくり読み上げる、睡眠とリラックスをテーマにした Android アプリ。</p>
+        <div class="card-links">
+          <a class="card-link" href="https://play.google.com/store/apps/details?id=com.konju.positivesleep" target="_blank" rel="noopener">Google Play</a>
+        </div>
+        <div class="chips"><span class="chip">Kotlin</span><span class="chip">AdMob</span></div>
+      </div>
+
       <div class="card">
         <div class="meta">個人プロジェクト ／ 進行中</div>
         <h3>Law Loop</h3>
-        <p>法令の定義同士の依存関係をグラフにして、定義の「循環」を検知するツール。まずは労働基準法から。いずれ辞書の定義の循環も調べたい。</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">networkx</span><span class="chip">Kaggle</span></div>
+        <p>法令や規程の定義同士の依存関係をグラフにして、定義の「循環」やリンク切れを検知する外部依存ゼロの Python ツール。</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Pure Python</span><span class="chip">Graph</span></div>
       </div>
-      <div class="card">
-        <div class="meta">Android アプリ</div>
-        <h3><a href="https://it-engineer-k.github.io/myAd/MU/ad.html" target="_blank" rel="noopener">ロック画メモ</a></h3>
-        <p>スマホのロック画面やホーム画面の壁紙にメモを表示するアプリ。持ち物メモや英単語帳に。</p>
-        <p style="margin-top:6px;font-size:.85rem"><a href="https://it-engineer-k.github.io/Lock-GA-Memo/privacy%20policy/" target="_blank" rel="noopener">プライバシーポリシー</a></p>
-        <div class="chips"><span class="chip">Android</span><span class="chip">AdMob</span></div>
-      </div>
-      <div class="card">
-        <div class="meta">Android アプリ</div>
-        <h3><a href="https://github.com/IT-Engineer-K/Positive-Sleep" target="_blank" rel="noopener">Positive Sleep</a></h3>
-        <p>睡眠をテーマにしたアプリ。広告収益で運用。</p>
-        <div class="chips"><span class="chip">Kotlin</span><span class="chip">AdMob</span></div>
-      </div>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <div class="meta">Google Play 公開中</div>
+      <h3 style="margin-bottom:12px">その他の公開 Android アプリ</h3>
+      <ul class="plist">
+        <li><a href="https://play.google.com/store/apps/details?id=com.konju.omikuji" target="_blank" rel="noopener">運気UPおみくじ</a><span>やさしいメッセージを届けるシンプルなおみくじアプリ。</span></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.konju.blink" target="_blank" rel="noopener">Blink Sensor</a><span>カメラで瞬きの間隔を検知して知らせる Android アプリ。</span></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.konju.positivewords" target="_blank" rel="noopener">ありがとう</a><span>前向きな言葉を書き留めて振り返るシンプルアプリ。</span></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.konju.stopmouthbreathing" target="_blank" rel="noopener">口呼吸アラート</a><span>口が開いたことを検知し、音と振動で知らせる Android アプリ。</span></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.konju.soundinterference" target="_blank" rel="noopener">音の干渉実験</a><span>2つの音の周波数差による「うなり」を体感する実験アプリ。</span></li>
+      </ul>
     </div>
   </section>
 
@@ -304,8 +396,16 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
   <section id="playground" class="reveal" style="--dot:var(--lav)">
     <h2>Playground</h2>
     <div class="card">
-      <p style="margin-bottom:14px">GitHub で公開してきた小さな作品やメモ。</p>
+      <p style="margin-bottom:14px">GitHub で公開してきた小さな作品や OSS ライブラリ、メモ。</p>
       <ul class="plist">
+        <li><a href="https://github.com/IT-Engineer-K/jp-receipt-items" target="_blank" rel="noopener">jp-receipt-items</a><span>OCR エンジン非依存で日本のレシート明細を構造化・算術検算する Python ライブラリ。</span></li>
+        <li><a href="https://github.com/IT-Engineer-K/doc-preproc" target="_blank" rel="noopener">doc-preproc</a><span>軽量・非破壊でドキュメント画像の品質診断と適応的前処理を行う Python ライブラリ。</span></li>
+        <li><a href="https://github.com/IT-Engineer-K/rule-what-if" target="_blank" rel="noopener">rule-what-if</a><span>ルール評価器の判定遷移と差分をオフライン比較する汎用バッチシミュレータ。</span></li>
+        <li><a href="https://github.com/IT-Engineer-K/audit-autopilot" target="_blank" rel="noopener">audit-autopilot</a><span>スキーマ検証と匿名化回帰テスト生成を行う外部依存ゼロの監査支援ツールキット。</span></li>
+        <li><a href="https://github.com/IT-Engineer-K/targeted-sampler" target="_blank" rel="noopener">targeted-sampler</a><span>SHA-256 重複排除と層化バケット管理を備えた外部依存ゼロのサンプル収集ライブラリ。</span></li>
+        <li><a href="https://github.com/IT-Engineer-K/unlock-ranker" target="_blank" rel="noopener">unlock-ranker</a><span>処理パイプラインのブロッカーを期待アンロック効果順に順位付けする Python ライブラリ。</span></li>
+        <li><a href="https://github.com/IT-Engineer-K/android-signing-mcp" target="_blank" rel="noopener">android-signing-mcp</a><span>署名付き Android ビルド（.aab / .apk）と事前検証を安全に行う MCP サーバ。</span></li>
+        <li><a href="https://github.com/IT-Engineer-K/desktop-control-mcp" target="_blank" rel="noopener">desktop-control-mcp</a><span>ESC 緊急停止と視覚オーバーレイを備えた Windows デスクトップ GUI 操作 MCP サーバ。</span></li>
         <li><a href="https://github.com/IT-Engineer-K/Code-Dirt-Checker" target="_blank" rel="noopener">Code-Dirt-Checker</a><span>AIと人が書き散らかしたコードを検出する。</span></li>
         <li><a href="https://github.com/IT-Engineer-K/AI-life-adviser" target="_blank" rel="noopener">AI-life-adviser</a><span>Google カレンダーなどから情報を取得し、ほめてくれるAI。</span></li>
         <li><a href="https://github.com/IT-Engineer-K/MCP-practive" target="_blank" rel="noopener">MCP-practive</a><span>MCPの理解を深めるために、APIとMCPサーバを自作。</span></li>
@@ -327,10 +427,17 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
     <h2>Likes</h2>
     <div class="card">
       <div class="chips" style="margin-top:0">
-        <span class="chip">📄 論文読解</span><span class="chip">💻 プログラミング</span><span class="chip">🎩 マジック</span><span class="chip">🎤 一人カラオケ</span><span class="chip">🎹 ピアノ</span>
-        <span class="chip">🧘 ボディスキャン瞑想</span><span class="chip">🔭 光を集めること</span>
-        <span class="chip">⚛️ 物理</span><span class="chip">📈 経済</span><span class="chip">⚖️ 法律</span>
-        <span class="chip">📱 SNS・発信</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-doc"/></svg>論文読解</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-code"/></svg>プログラミング</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-wand"/></svg>マジック</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-mic"/></svg>一人カラオケ</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-music"/></svg>ピアノ</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-leaf"/></svg>ボディスキャン瞑想</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-sun"/></svg>光を集めること</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-atom"/></svg>物理</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-chart"/></svg>経済</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-scale"/></svg>法律</span>
+        <span class="chip"><svg class="cico" aria-hidden="true"><use href="#i-share"/></svg>SNS・発信</span>
       </div>
       <p style="margin-top:16px">光を集める（集光）という行為にロマンを感じます。</p>
     </div>
@@ -340,6 +447,7 @@ footer{text-align:center;padding:48px 0 64px;color:var(--muted);font-size:.85rem
 
 <footer>
   <p>お問い合わせは <a href="https://x.com/IT16710274" target="_blank" rel="noopener">X（@IT16710274）</a> の DM からどうぞ。</p>
+  <p class="foot-nav"><a href="#top">トップへ戻る</a></p>
 </footer>
 
 <script>
